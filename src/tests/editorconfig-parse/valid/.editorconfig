@@ -1,0 +1,5 @@
+[*.nix]
+max-inline-attrs = 1
+max-inline-array-items = 1
+space-on-array-elements = true
+args-style = nixpkgs

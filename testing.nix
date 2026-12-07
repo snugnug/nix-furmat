@@ -1,31 +1,31 @@
-{}: {
-  array = ["elem1" "elem2"];
+{pkgs, thing, thing2, thing3, idk, ...}: {
+	testing = "hello";
 
-  array2 = [
-    "test"
-    "asdf"
-    "hello"
-  ];
+	wtf = [
+		"thing"
+"thing"
+"thingy"
+"hi"
+	];
 
-  attrset = {
-    thething = "one";
-    theotherthing = 2;
-  };
+screw = { 
+you = true; 
+};
 
-  attrset2 = {
-    thething = "one";
-    fraud = true;
-    theotherthing = 3;
-  };
+this_is = {
+	yet_another = "test";
+	idk = 24;
+	isaidhey = "whatsgoingon";
+};
 
-  wow = "ok";
+hello = ["hi"];
 
-  i_am_formatted_weirdly = "";
+my_magic = /* lua */ ''
+print("good morning!")
 
-  iamlong = ''
-    hello
-         goodbye
+thing = {
+	idk = true
+}
 
-      no
-  '';
+'';
 }

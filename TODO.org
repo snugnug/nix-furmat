@@ -1,3 +1,5 @@
+* TODO write tests
+* TODO add more configurable options
 * actual feature shit
 ** input 1 (lavember)
 tabs support, or changing indent level
@@ -29,3 +31,18 @@ respect .editorconfig values instead of making our own options
 have nix options get read from a [*.nix] section
 https://github.com/editorconfig/editorconfig/wiki/EditorConfig-Properties
 https://github.com/TheDaemoness/ec4rs
+** input 5 (twig)
+in a module I usually do
+#+begin_src nix
+outer = {
+  inner = x;
+};
+#+end_src
+but in a function I sometimes o
+#+begin_src nix
+z = f { x = y; };
+z = f { inherit x; };
+#+end_src
+by function I mean like a helper or import
+obviously modules are functions but that's not the point
+technically a function so could just collapse it when it's something like that

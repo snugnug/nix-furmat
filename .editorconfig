@@ -1,3 +1,5 @@
 [*.nix]
-min-to-one-line-attrset = 1
+max-inline-attrs = 1
+max-inline-array-items = 1
 space-on-array-elements = true
+# args-style = nixpkgs
