@@ -1,3 +1,4 @@
+* TODO update nixon
 * TODO write tests
 * TODO add more configurable options
 * actual feature shit
